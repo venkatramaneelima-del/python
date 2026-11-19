@@ -1,0 +1,10 @@
+TF-IDF Baseline Accuracy: 0.2000
+              precision    recall  f1-score   support
+
+     billing       0.20      1.00      0.33         1
+    delivery       0.00      0.00      0.00         2
+   technical       0.00      0.00      0.00         2
+
+    accuracy                           0.20         5
+   macro avg       0.07      0.33      0.11         5
+weighted avg       0.04      0.20      0.07         5

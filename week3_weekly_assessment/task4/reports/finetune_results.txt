@@ -1,0 +1,2 @@
+Fine-tuned DistilBERT accuracy: 0.3333
+Epochs: 3

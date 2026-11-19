@@ -1,0 +1,16 @@
+text,label
+"My payment failed during checkout",billing
+"I need a refund for my order",billing
+"My invoice amount is incorrect",billing
+"I was charged twice for one order",billing
+"Please update my payment method",billing
+"I cannot log in to my account",technical
+"The application keeps crashing",technical
+"I receive an error when opening the app",technical
+"My password reset link is not working",technical
+"The website is very slow",technical
+"Where is my order",delivery
+"My package has not arrived",delivery
+"I received the wrong product",delivery
+"My delivery is delayed",delivery
+"Please track my shipment",delivery

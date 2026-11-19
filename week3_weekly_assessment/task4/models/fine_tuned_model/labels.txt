@@ -1,0 +1,3 @@
+0=billing
+1=delivery
+2=technical

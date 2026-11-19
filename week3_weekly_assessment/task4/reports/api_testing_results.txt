@@ -1,0 +1,27 @@
+TASK 4 - API TESTING RESULTS
+
+Project: Support Ticket Classifier
+API: FastAPI
+Endpoint: POST /predict
+
+Test 1: Billing
+Input: I was charged twice for my monthly subscription
+Actual Prediction: billing
+Status: Correct
+
+Test 2: Delivery
+Input: My order has not arrived yet
+Actual Prediction: billing
+Status: Incorrect
+
+Test 3: Technical
+Input: My application keeps crashing when I log in
+Actual Prediction: technical
+Status: Correct
+
+HTTP Status Code: 200
+API Testing: Completed
+
+Note:
+The delivery prediction needs improvement.
+The model was trained using a small dataset.

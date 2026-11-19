@@ -1,0 +1,24 @@
+WEEK 3 - TASK 3
+NLP BASELINE AND TRANSFORMER
+
+1. Baseline Model
+Algorithm: TF-IDF + Logistic Regression
+Output: baseline_results.txt
+
+2. Transformer Model
+Algorithm: DistilBERT
+Training Epochs: 3
+Output: distilbert_results.txt
+
+3. Comparison
+The TF-IDF model converts text into numerical features.
+Logistic Regression performs text classification.
+DistilBERT uses transformer-based language representations.
+Both models are evaluated using accuracy, precision,
+recall and F1-score.
+
+4. Conclusion
+The two models demonstrate traditional NLP and
+transformer-based text classification.
+Their performance can be compared using the
+saved evaluation reports.

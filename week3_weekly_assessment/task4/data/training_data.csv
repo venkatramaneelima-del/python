@@ -1,0 +1,16 @@
+text,label
+"I cannot login to my account",technical
+"The application is crashing",technical
+"My password is not working",technical
+"Website shows an error",technical
+"The app is running slowly",technical
+"I need a refund",billing
+"My payment failed",billing
+"I was charged twice",billing
+"My invoice is incorrect",billing
+"Please update my payment details",billing
+"My order is delayed",delivery
+"Where is my package",delivery
+"I received the wrong product",delivery
+"Track my shipment",delivery
+"My delivery has not arrived",delivery
