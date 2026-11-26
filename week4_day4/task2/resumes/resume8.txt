@@ -1,0 +1,25 @@
+ANANYA IYER
+
+QA Engineer
+
+Email: ananya.iyer@example.com
+Phone: 9000000008
+
+SKILLS:
+Manual Testing, Selenium, Python, Jira, SQL
+
+EXPERIENCE:
+2 years of experience testing web
+applications and documenting defects.
+
+EDUCATION:
+B.E. Computer Engineering, 2022
+
+PROJECTS:
+E-commerce Website Testing
+Test Case Management
+
+STRENGTHS:
+Attention to detail
+Communication
+Analytical thinking

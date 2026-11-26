@@ -1,0 +1,19 @@
+PRIYA REDDY
+Data Analyst
+Email: priya.reddy@example.com
+Phone: 9000000002
+SKILLS:
+SQL, Python, Excel, Power BI, Pandas
+EXPERIENCE:
+1.5 years of experience preparing reports
+and analyzing business data.
+Created dashboards for sales and
+operations teams.
+EDUCATION:
+B.Sc. Statistics, 2022
+PROJECTS:
+Sales Performance Dashboard
+Customer Data Analysis
+STRENGTHS:
+Analytical thinking
+Attention to detail

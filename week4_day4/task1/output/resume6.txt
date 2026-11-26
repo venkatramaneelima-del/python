@@ -1,0 +1,19 @@
+RAHUL VERMA
+Machine Learning Engineer
+Email: rahul.verma@example.com
+Phone: 9000000005
+SKILLS:
+Python, Machine Learning, Scikit-learn,
+Pandas, NumPy
+EXPERIENCE:
+2.5 years of experience developing and
+evaluating machine learning models.
+EDUCATION:
+M.Sc. Computer Science, 2022
+PROJECTS:
+House Price Prediction
+Customer Churn Prediction
+STRENGTHS:
+Research
+Experimentation
+Problem solving

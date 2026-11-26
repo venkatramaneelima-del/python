@@ -1,0 +1,18 @@
+{
+    "name": "RAHUL VERMA",
+    "email": "rahul.verma@example.com",
+    "phone": "9000000005",
+    "skills": [
+        "Python",
+        "Machine Learning",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy"
+    ],
+    "education": "M.Sc. Computer Science, 2022",
+    "experience": "2.5 years of experience developing and evaluating machine learning models.",
+    "projects": [
+        "House Price Prediction",
+        "Customer Churn Prediction"
+    ]
+}

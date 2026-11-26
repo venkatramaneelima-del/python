@@ -1,0 +1,26 @@
+MEERA JOSEPH
+
+Database Developer
+
+Email: meera.joseph@example.com
+Phone: 9000000006
+
+SKILLS:
+SQL, PostgreSQL, MySQL, Database Design,
+Python
+
+EXPERIENCE:
+4 years of experience writing SQL queries
+and maintaining databases.
+
+EDUCATION:
+BCA, 2020
+
+PROJECTS:
+Library Database
+Order Management Database
+
+STRENGTHS:
+Organization
+Troubleshooting
+Communication

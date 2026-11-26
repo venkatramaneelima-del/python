@@ -1,0 +1,18 @@
+{
+    "name": "Karthik Naidu",
+    "email": "karthik.naidu@example.com",
+    "phone": "9000000003",
+    "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Git"
+    ],
+    "education": "B.Tech Computer Science, 2021",
+    "experience": "3 years of experience building responsive web interfaces",
+    "projects": [
+        "Online Book Store",
+        "Portfolio Website"
+    ]
+}

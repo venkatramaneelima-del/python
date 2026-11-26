@@ -1,0 +1,13 @@
+Name: John Smith
+Email: john@gmail.com
+Phone: 9876543210
+Skills:
+Python, SQL, Django, Flask
+Experience:
+2 years of Python development.
+Education:
+Bachelor of Computer Applications.
+Strengths:
+Problem solving and communication.
+Projects:
+Employee Management System.
