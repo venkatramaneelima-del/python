@@ -1,0 +1,17 @@
+{
+    "name": "SNEHA KUMAR",
+    "email": "sneha.kumar@example.com",
+    "phone": "9000000004",
+    "skills": [
+        "Java",
+        "OOP",
+        "SQL",
+        "Spring Boot",
+        "REST API"
+    ],
+    "education": "B.Tech Information Technology, 2024",
+    "experience": "6 months internship experience in backend development",
+    "projects": [
+        "Library Management Application"
+    ]
+}

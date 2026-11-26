@@ -1,0 +1,25 @@
+KARTHIK NAIDU
+
+Frontend Developer
+
+Email: karthik.naidu@example.com
+Phone: 9000000003
+
+SKILLS:
+HTML, CSS, JavaScript, React, Git
+
+EXPERIENCE:
+3 years of experience building responsive
+web interfaces.
+
+EDUCATION:
+B.Tech Computer Science, 2021
+
+PROJECTS:
+Online Book Store
+Portfolio Website
+
+STRENGTHS:
+Creativity
+Collaboration
+Debugging

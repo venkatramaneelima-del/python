@@ -1,0 +1,18 @@
+{
+    "name": "PRIYA REDDY",
+    "email": "priya.reddy@example.com",
+    "phone": "9000000002",
+    "skills": [
+        "SQL",
+        "Python",
+        "Excel",
+        "Power BI",
+        "Pandas"
+    ],
+    "education": "B.Sc. Statistics, 2022",
+    "experience": "[{\"years\": 1.5, \"description\": \"Preparing reports and analyzing business data.\", \"responsibilities\": \"Created dashboards for sales and operations teams.\"}]",
+    "projects": [
+        "Sales Performance Dashboard",
+        "Customer Data Analysis"
+    ]
+}

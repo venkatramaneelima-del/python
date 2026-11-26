@@ -1,0 +1,18 @@
+{
+    "name": "ANANYA IYER",
+    "email": "ananya.iyer@example.com",
+    "phone": "9000000008",
+    "skills": [
+        "Manual Testing",
+        "Selenium",
+        "Python",
+        "Jira",
+        "SQL"
+    ],
+    "education": "B.E. Computer Engineering, 2022",
+    "experience": "2 years of experience testing web applications and documenting defects",
+    "projects": [
+        "E-commerce Website Testing",
+        "Test Case Management"
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "name": "John Smith",
+    "email": "john@gmail.com",
+    "phone": "9876543210",
+    "skills": [
+        "Python",
+        "SQL",
+        "Django",
+        "Flask"
+    ],
+    "education": "Bachelor of Computer Applications",
+    "experience": "2 years of Python development",
+    "projects": [
+        "Employee Management System"
+    ]
+}

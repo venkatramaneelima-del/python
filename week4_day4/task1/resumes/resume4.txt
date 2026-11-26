@@ -1,0 +1,24 @@
+SNEHA KUMAR
+
+Junior Java Developer
+
+Email: sneha.kumar@example.com
+Phone: 9000000004
+
+SKILLS:
+Java, OOP, SQL, Spring Boot, REST API
+
+EXPERIENCE:
+6 months internship experience in
+backend development.
+
+EDUCATION:
+B.Tech Information Technology, 2024
+
+PROJECTS:
+Library Management Application
+
+STRENGTHS:
+Learning agility
+Teamwork
+Communication
